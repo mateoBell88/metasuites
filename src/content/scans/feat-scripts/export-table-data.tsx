@@ -74,7 +74,6 @@ const genExportTableDataBtn = async (
     case SCAN_PAGES.TOKEN.name:
       {
         const iframes = document.querySelectorAll<HTMLIFrameElement>('iframe')
-        console.log('iframes', iframes)
         for (let i = 0; i < iframes.length; ++i) {
           const iframe = iframes[i]
           if (validOrigin(iframe.src)) {

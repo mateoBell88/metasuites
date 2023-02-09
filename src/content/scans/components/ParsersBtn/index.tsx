@@ -44,11 +44,11 @@ const ParsersBtn: FC<Props> = ({ chain }) => {
       )}
       {transactionViewerPathname && (
         <a
-          href={`https://tx.eth.samczsun.com/${transactionViewerPathname}/${txHash}`}
+          href={`https://openchain.xyz/trace/${transactionViewerPathname}/${txHash}`}
           target="_blank"
           rel="noopener noreferrer"
         >
-          Transaction Viewer
+          OpenChain
         </a>
       )}
       {tenderlyPathname && (

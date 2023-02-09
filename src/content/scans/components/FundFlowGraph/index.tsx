@@ -29,8 +29,6 @@ import genDotStr from './dot'
 import {
   initNodes,
   onDownload,
-  GRAPH_DEFAULT_WIDTH,
-  GRAPH_DEFAULT_HEIGHT,
   toggleShowAddressIdx,
   getFundFlowImages
 } from './graph'
@@ -207,13 +205,11 @@ const ModalFundFlow: FC<Props> = ({ visible, mainAddress, chain, onClose }) => {
 
   useEffect(() => {
     if (fundFlow?.nodes.length && fundFlow.edges.length) {
-      const width =
-        graphContainerRef.current?.offsetWidth ?? GRAPH_DEFAULT_WIDTH
-      const height =
-        graphContainerRef.current?.offsetHeight ?? GRAPH_DEFAULT_HEIGHT
       graphvizRef.current = graphviz(`#graph`)
-        .width(width)
-        .height(height)
+        // @ts-ignore
+        .width('100%')
+        // @ts-ignore
+        .height('100%')
         .options({
           zoom: true,
           fit: true,
