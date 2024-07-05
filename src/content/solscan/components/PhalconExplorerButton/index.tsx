@@ -41,7 +41,7 @@ const PhalconExplorerButton: FC<Props> = ({ txHash }) => {
           fill="white"
         />
       </svg>
-      Open in Phalcon Explorer
+      Phalcon Explorer
     </Button>
   )
 }
